@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=Greenlight
+Exec=flatpak run io.github.unknownskl.greenlight --fullscreen --connect=<Console ID>
